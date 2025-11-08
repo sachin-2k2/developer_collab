@@ -14,7 +14,7 @@ class _AIChatBotState extends State<AIChatBot> {
   final List<Map<String, String>> _messages = [];
 
   final String apiKey =
-      "AIzaSyCUigugkocmYWnNjC__XPzjH2f_SLtIZYc"; // 🔑 replace with your Gemini key
+      ""; // 🔑 replace with your Gemini key
   bool _isLoading = false;
 
   /// 💬 Send message to Gemini
